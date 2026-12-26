@@ -13,3 +13,5 @@ This skill builder deepened my understanding of:
   If...Else Conditional Statements
   While Loops and Try/Except Exception Handling
   Nested Statements
+  Functions
+  
