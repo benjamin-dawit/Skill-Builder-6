@@ -14,4 +14,4 @@ This skill builder deepened my understanding of:
   While Loops and Try/Except Exception Handling
   Nested Statements
   Functions
-  
+  Error Checking and Preventing Code Bugs
